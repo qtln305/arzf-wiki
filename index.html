@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anime Rounds Zombie Fight wiki</title>
+<meta name="claude:search" content="A player wiki for the Roblox co-op zombies game Anime Rounds Zombie Fight, with real in-game screenshots. It has step-by-step map guides for Gloamport and Whitepine Lake, including the full Lights of Gloamport Easter egg, shield parts, quests and secrets, plus perks, power-ups, Chewers, prestige, leaderboards, controls and the December 20 update notes. Like a fan wiki or strategy guide.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0909;--deep:#060404;--card:#1b1212;--ink:#f4ede8;--dim:#c9b8b2;--gold:#ff3b30;--red:#ff3b30;--cyan:#ff8f84;--line:#3d1c1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,7vw,76px);color:var(--ink)}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:18px}
+h3{font-size:26px;margin-bottom:10px;color:var(--gold)}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--cyan)}
+.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--deep)}
+header.hero_old{position:relative;overflow:hidden;background:linear-gradient(#050303,#2a0c0b 70%,#0d2427);min-height:520px;display:grid}
+header.hero_old svg{position:absolute;inset:0;width:100%;height:100%}
+header .copy{position:relative;align-self:end;padding:clamp(24px,5vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto;width:100%}
+header .copy p{font-size:18px;color:var(--ink);text-shadow:0 2px 8px #000}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:800;padding:4px 12px;border-radius:4px;margin-bottom:12px;font-size:14px}
+nav.scroll{position:sticky;top:0;z-index:5;background:#050303;display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:700;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--card);outline:2px solid var(--gold)}
+nav a[aria-current=page]{background:var(--gold);color:#fff}
+[data-page][hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px}
+.card{background:var(--card);border-radius:12px;padding:24px 26px}
+.alt .card{background:#180f0f}
+.card p,.card li{color:var(--dim)}
+.card ul{margin:0;padding-left:18px}
+.loop{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px;padding:0;list-style:none}
+.loop li{background:var(--card);padding:10px 14px;border-radius:8px;font-weight:700}
+.loop li b{color:var(--gold);margin-right:6px}
+.num{font-family:Bangers,Impact,sans-serif;font-size:44px;color:var(--gold);line-height:1}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;margin-top:20px}
+.facts div{border-top:3px solid var(--gold);padding-top:10px}
+.facts span{display:block;color:var(--dim);font-size:15px}
+.new{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.new .card h3{color:var(--ink)}
+.new .card h3 small{display:block;font-family:"Nunito Sans",sans-serif;font-size:13px;color:var(--cyan);letter-spacing:0;margin-bottom:4px;font-weight:800}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold);font-weight:800}
+td:first-child{font-weight:800;white-space:nowrap}
+td{color:var(--dim)}
+.rar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:14px 0}
+.rar div{border-radius:8px;padding:14px;font-weight:800;color:#111}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{background:var(--card);border-radius:8px;padding:12px 16px 12px 56px;position:relative;color:var(--dim)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:8px;font-family:Bangers,Impact,sans-serif;font-size:30px;color:var(--gold)}
+.steps b{color:var(--ink)}
+kbd{background:#050303;border:1px solid var(--line);border-bottom-width:3px;border-radius:5px;padding:1px 7px;font:700 14px "Nunito Sans",sans-serif;color:var(--ink)}
+figure{margin:0}figure img,.shot{display:block;width:100%;height:auto;border-radius:8px;background:#050303}
+figcaption{color:var(--dim);font-size:14px;margin-top:6px}
+.card>img{margin:-24px -26px 18px;width:calc(100% + 52px);max-width:none;border-radius:10px 10px 0 0;aspect-ratio:16/9;object-fit:cover;display:block}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:center;max-width:1240px;margin:0 auto}
+.top img{width:100%;max-height:620px;object-fit:cover;border-radius:12px;box-shadow:0 20px 60px #000a}
+@media(max-width:760px){.top{grid-template-columns:1fr}.top img{max-height:360px}}
+.guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 48px;align-items:start;margin-bottom:56px;padding-bottom:48px;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.guide{grid-template-columns:1fr}}
+.guide h3{font-size:30px}
+.where{display:grid;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.where li{background:var(--card);border-radius:8px;padding:10px 14px;color:var(--dim)}
+.where b{color:var(--ink)}
+.tip{border-left:4px solid var(--red);background:#241413;padding:10px 14px;border-radius:0 8px 8px 0;color:var(--ink);margin:12px 0;max-width:68ch}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:16px}
+.pics img{aspect-ratio:4/3;object-fit:cover}
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:20px}
+.go a{display:block;background:var(--card);border-radius:12px;padding:22px 24px;text-decoration:none;color:var(--ink);border:2px solid transparent;min-height:44px}
+.go a:hover,.go a:focus-visible{border-color:var(--gold);outline:none}
+.go b{display:block;font-size:19px;margin-bottom:4px}.go span{color:var(--dim)}
+.acc{display:grid;gap:12px;max-width:820px;margin-top:20px}
+details{background:var(--card);border-radius:10px;padding:0 22px}
+summary{cursor:pointer;font-weight:800;font-size:18px;padding:16px 0;min-height:44px}
+summary:focus-visible{outline:2px solid var(--gold)}
+details p{color:var(--dim);margin:0 0 18px}
+.next{margin-top:48px}.next a{display:inline-block;background:var(--gold);color:#fff;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:8px}
+.steps{gap:16px}.steps li{padding:16px 20px 16px 60px}
+.where{gap:12px}.where li{padding:12px 16px}
+footer{background:#050303;color:var(--dim);font-size:14px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--gold);font-weight:800}}
+@media(prefers-reduced-motion:no-preference){.beam{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.55}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll" aria-label="Pages"><a href="#home" data-to="home">Home</a><a href="#how-to-play" data-to="how-to-play">How to play</a><a href="#gloamport" data-to="gloamport">Gloamport</a><a href="#easter-egg" data-to="easter-egg">Easter egg</a><a href="#secrets" data-to="secrets">Secrets</a><a href="#whitepine" data-to="whitepine">Whitepine</a><a href="#gear" data-to="gear">Perks and gear</a><a href="#progress" data-to="progress">Progress and controls</a></nav>
+
+<header class="band hero2" data-page="home" style="background:radial-gradient(circle at 80% 20%,#5a1210,#0c0707 60%)">
+<div class="top">
+ <div>
+  <span class="tag">December 20 update</span>
+  <h1>Anime Rounds<br>Zombie Fight</h1>
+  <p style="font-size:18px">A co-op round-based zombies game on Roblox. Pick an anime hero, hold the windows with up to three friends, and see how many rounds you can survive. This wiki has full step-by-step guides for both maps, including the Gloamport Easter egg.</p>
+ </div>
+ <figure><img src="img/door.jpg" alt="First-person view on Gloamport at night with festival lights and a gate swinging open"><figcaption>In game: a Gloamport gate swinging open under the festival lights</figcaption></figure>
+</div>
+</header>
+
+
+
+<section class="band" id="s-start" data-page="home">
+<div class="wrap">
+ <h2>Where to start</h2>
+ <p>Pick what you need. Each page covers one thing.</p>
+ <div class="go">
+  <a href="#how-to-play"><b>New to the game?</b><span>How a match works, the basics and the maps.</span></a>
+  <a href="#gloamport"><b>Playing Gloamport?</b><span>Power, the shield, the seals and the Grimoire, in order.</span></a>
+  <a href="#easter-egg"><b>Going for the Easter egg?</b><span>Every step of Lights of Gloamport and the boss fight.</span></a>
+  <a href="#secrets"><b>Hunting secrets?</b><span>Side quests and hidden things on Gloamport.</span></a>
+  <a href="#whitepine"><b>Playing Whitepine Lake?</b><span>Power, the shield, Ghost the sled dog and the lake.</span></a>
+  <a href="#gear"><b>Looking something up?</b><span>Perks, power-ups, Chewers and heroes.</span></a>
+ </div>
+</div>
+</section>
+<section class="band" id="s-new" data-page="home">
+<div class="wrap">
+ <h2>What's new in the December 20 update</h2>
+ <p>The biggest drop so far. Here's what changed for players.</p>
+ <div class="new">
+  <div class="card"><img src="img/leaderboard.jpg" alt="The new leaderboard screen" loading="lazy"><h3><small>Leaderboards</small>BO3-style leaderboards</h3><p>A full-screen board under Extras. Tabs per map, and columns for round, time, kills, headshots, revives and downs. Filter by Solo, Duo, Trio or Squad, Global or Friends, highest round or fastest Easter egg, and Standard or Classic. Highest round wins, and the faster time breaks a tie.</p></div>
+  <div class="card"><h3><small>Progression</small>Prestige that keeps your guns</h3><p>Prestige now works from the menu. Your guns, attachments, camos and weapon levels all stay. Only classic Chewers relock until you level back up. Each prestige gives a Permanent Unlock token to keep one open for good.</p></div>
+  <div class="card"><h3><small>Chewers</small>Coloured by rarity</h3><p>Every Chewer is now coloured by its rarity everywhere: the Collection, your packs, the machine and the HUD. Saving packs works properly too.</p></div>
+  <div class="card"><img src="img/notify.jpg" alt="3D unlock and level-up notifications" loading="lazy"><h3><small>Presentation</small>BO3-style notifications</h3><p>Level ups, unlocks, challenges, badges and power-ups pop up with a 3D icon, light rays and sparks. Unlocks show a padlock springing open.</p></div>
+  <div class="card"><img src="img/intro.jpg" alt="The rift from the story intro" loading="lazy"><h3><small>Story</small>"The Bell" story intro</h3><p>Matches open with a 70-second cinematic about the night the dead rose in Gloamport. You can vote to skip it.</p></div>
+  <div class="card"><img src="img/tunnel.jpg" alt="The flooded East Tunnel in the Tram Depot" loading="lazy"><h3><small>Maps</small>New doors and the train yard</h3><p>All 33 buyable doors and debris piles have new models with open or break animations. The Tram Depot has a wrecked tram and a flooded tunnel that tells what happened to Car 9. Every barricade window now has its own yard behind it.</p></div>
+  <div class="card"><img src="img/herocard.jpg" alt="The hero card with HD ability icons" loading="lazy"><h3><small>Heroes</small>Every hero's own VFX</h3><p>Heroes have their own flowing aura and ability effects that match their powers. The same star glow under everyone's feet is gone. The hero card has new HD ability icons.</p></div>
+  <div class="card"><img src="img/drops.jpg" alt="Modelled power-up drops" loading="lazy"><h3><small>Balance</small>Power-ups and high rounds</h3><p>Power-ups drop less often and are spaced out: at most one in rounds 1 to 3, and at least 10 kills between drops. Zombie health at high rounds is tuned for high-round attempts.</p></div>
+  <div class="card"><img src="img/beach.jpg" alt="The menu beach" loading="lazy"><h3><small>Menu</small>The beach comes alive</h3><p>Every beachgoer has a personality. Random events can happen: a zombie invasion where your hero's aura protects you, a whale, a UFO, a crab conga and more. The DJ now plays hard bass and the beach ball bounces to it.</p></div>
+  <div class="card"><img src="img/crate.jpg" alt="The remodelled Fate Crate and its sky beam" loading="lazy"><h3><small>More</small>Smaller changes</h3><ul><li>Fate Crate remodel with a beam in the sky so you can find it</li><li>A crafting table for the shield, with a hold-to-build animation</li><li>Full keybind editing in Options</li><li>Classic mode gives +25% XP</li><li>Sprint cancels a reload on every gun</li><li>Red dot sights fixed</li><li>Animated gun skins</li><li>Red barrels are one use per match</li><li>No more blinking textures or floating lamp lights</li></ul></div>
+ </div>
+
+ <p class="next"><a href="#how-to-play">Next: How to play →</a></p>
+</div>
+</section>
+
+<section class="band" id="s-play" data-page="how-to-play">
+<div class="wrap">
+ <h2>How to play</h2>
+ <p>Undead come in rounds through boarded windows. Every kill and every plank you put back earns points. Spend them to open the map and get stronger. The match ends when the whole squad is down.</p>
+ <ul class="loop">
+  <li><b>1</b>Hold the windows</li><li><b>2</b>Earn points</li><li><b>3</b>Buy wall guns and doors</li><li><b>4</b>Turn on the power</li><li><b>5</b>Drink perks</li><li><b>6</b>Roll the Fate Crate</li><li><b>7</b>Chase the Easter egg</li>
+ </ul>
+ <div class="facts">
+  <div><span class="num">150</span><span>Health: three hits and you're down</span></div>
+  <div><span class="num">4s</span><span>Time to revive a teammate (1.5s with Second Wind)</span></div>
+  <div><span class="num">5%</span><span>Points you lose when downed (they go to whoever revives you)</span></div>
+  <div><span class="num">4</span><span>Players in a squad</span></div>
+ </div>
+ <div class="grid" style="margin-top:24px">
+  <div class="card"><h3>Wall guns</h3><p>Guns are drawn in chalk on the walls. Walk up and buy one, or buy ammo for it later.</p></div>
+  <div class="card"><h3>Fate Crate</h3><p>The mystery box. Look for the cyan beam in the sky. It moves around the map after a while.</p></div>
+  <div class="card"><h3>Shield</h3><p>Find the three shield parts around the map, then take them to the crafting table and hold to build.</p></div>
+  <div class="card"><h3>Perks and Chewers</h3><p>Perk machines and the Chewer Machine stand around every map.</p></div>
+  <div class="card"><h3>Sprint</h3><p>Sprint is unlimited. Sprinting cancels a reload, so you can always run.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="s-maps" data-page="how-to-play">
+<div class="wrap">
+ <h2>Maps</h2>
+ <div class="grid">
+  <div class="card"><img src="img/plaza.jpg" alt="Rainfall Plaza at night" loading="lazy"><h3>Gloamport</h3><p>The main map: a 1940s harbour town on a rainy festival night. A plaza, tram depot, Press Street, docks, a cathedral on an island, and a Lantern Festival. It has tide and ferry events, the Veil, quests, a full Easter egg and a boss. <a href="#gloamport">Full guide</a>.</p></div>
+  <div class="card"><img src="img/lodge.jpg" alt="Inside a Whitepine log cabin" loading="lazy"><h3>Whitepine Lake</h3><p>A mountain lake resort that froze solid in one afternoon in July. Lodge, cabins, a kennel, a sawmill, a boathouse, the frozen lake and a gondola up the mountain. <a href="#whitepine">Full guide</a>.</p></div>
+ </div>
+ <div class="pics">
+  <figure><img src="img/doors_gp.jpg" alt="Gloamport door designs" loading="lazy"><figcaption>Gloamport's new buyable doors</figcaption></figure>
+  <figure><img src="img/doors_wp.jpg" alt="Whitepine door designs" loading="lazy"><figcaption>Whitepine's new doors and snow drifts</figcaption></figure>
+  <figure><img src="img/door.jpg" alt="A door opening in game" loading="lazy"><figcaption>A door opening in a match</figcaption></figure>
+  <figure><img src="img/buffer.jpg" alt="Tram Depot buffer stop" loading="lazy"><figcaption>The Tram Depot train yard</figcaption></figure>
+ </div>
+
+ <p class="next"><a href="#gloamport">Next: Gloamport →</a></p>
+</div>
+</section>
+
+<section class="band" id="s-gloamport" data-page="gloamport">
+<div class="wrap">
+ <h2>Gloamport guide</h2>
+ <p>You start in Rainfall Plaza. The map rings the Choir Cathedral, which sits on an island in a moat in the middle. Here's everything you can build, unlock and find, roughly in the order a team does it.</p>
+
+ <div class="guide">
+  <div>
+   <h3>1. Turn on the power</h3>
+   <p>The Main Breaker is on the north wall of the No. 2 Engine Shed in the Tram Depot. Two routes lead there: east through the Market Passage, Fish Market, Cannery and Customs House (about 3,750 points of doors), or west through Velvet Row, the Speakeasy and Press Street (about 4,500).</p>
+   <p>Power turns on most perk machines, the traps and the teleporter. The teleporter pad in the Depot yard sends you back to the Plaza.</p>
+  </div>
+  <div>
+   <h3>2. Walk the Veil</h3>
+   <p>Moth Mask stands are on the Lantern Promenade, Velvet Row, the Harbor Docks and in the Press District. Put on a mask to step into the spirit side of the city for 30 seconds or 3 hits. You can't use guns there, but your Moth Light dazes undead and lights up hidden things. You snap back to where you put the mask on.</p>
+   <p>A lot of the map's secrets only show up in the Veil.</p>
+  </div>
+ </div>
+
+ <div class="guide">
+  <div>
+   <h3>3. Build the Harbor Door shield</h3>
+   <p>Three parts are hidden around the map. Each part is at one of three spots, picked at random every match, so check them all.</p>
+   <ul class="where">
+    <li><b>Door panel</b> (a broken red harbour door section): Tram Depot yard, the Market Passage, or Velvet Row.</li>
+    <li><b>Ship's lantern</b> (brass): Velvet Row, the Harbor Docks, or the Engine Shed.</li>
+    <li><b>Carry straps</b> (leather with a grip bar): the Press District, the Harbor Docks, or the Cathedral island.</li>
+   </ul>
+   <p>Take them to the crafting table against the west shopfronts on Velvet Row and <b>hold E</b> to build. After that, anyone can take a shield for free from the table, and grab a new one when theirs breaks.</p>
+   <div class="tip">The shield blocks hits from behind and you can bash with it. Bless it at the anvil next to the jukebox in the Blue Moth Lounge while you're in the Veil, and every bash lets out a lantern burst.</div>
+  </div>
+  <div>
+   <h3>4. Light the three Lantern Seals</h3>
+   <p>Each seal is a Choir ritual. Find its item, place it on the altar, then stand in the ring for 60 seconds while undead and Ink Crawlers pour in. Everyone gets 500 points per seal. All three seals open the Cathedral.</p>
+   <ul class="where">
+    <li><b>Pearl brooch</b> (pink altar, Speakeasy): in the Veil, follow Odette the singer's ghost to her dressing room in the Orpheon Theater. She waits for you if you fall behind.</li>
+    <li><b>Ship's bell</b> (green altar, Customs House): shoot the docks crane's hook loose, then smash the crate it drops.</li>
+    <li><b>Printing plate</b> (amber altar, Press District): pull the 3 press levers in the Gazette within 10 seconds.</li>
+   </ul>
+  </div>
+ </div>
+
+ <div class="guide">
+  <div>
+   <h3>5. The Inkbound Grimoire</h3>
+   <p>Gloamport's wonder weapon. Collect three pages:</p>
+   <ul class="where">
+    <li>Under the Blue Moth Lounge stage: search the hatch.</li>
+    <li>In the docks crane's cargo net: shoot it down.</li>
+    <li>On the Gazette ledge: only there in the Veil.</li>
+   </ul>
+   <p>Bring all three to the bookbinder's desk in the Press District and defend it for 60 seconds. Then every player can take a Grimoire from the desk, and it joins the Fate Crate too.</p>
+   <p>Firing sends an ink tentacle that grabs undead along your aim. The alt key throws an ink pool that slows everything in it. Upgrade it at the Soul Forge for the Abyssal Opus, which grabs three and opens a whirlpool.</p>
+   <div class="tip">Fill all three Ink Wells (Velvet Row, the Cannery and the Press District) by getting 20 kills next to each. Every Grimoire then grabs two at once and its ink pools last longer.</div>
+  </div>
+  <div>
+   <h3>6. Upgrade at the Soul Forge</h3>
+   <p>The Soul Forge is in the Choir Cathedral. Pay, it takes the gun you're holding and forges it, then grab the upgraded gun back before it's gone. Pay again on an upgraded gun to re-forge it for a different ammo effect. The Cathedral also has five perks.</p>
+   <figure style="margin-top:14px"><img class="shot" src="img/perk.jpg" alt="Second Wind perk machine" loading="lazy"><figcaption>A perk machine on Gloamport</figcaption></figure>
+  </div>
+ </div>
+
+ <p class="next"><a href="#easter-egg">Next: Easter egg →</a></p>
+</div>
+</section>
+
+<section class="band" id="s-easter-egg" data-page="easter-egg">
+<div class="wrap">
+ <h2>Easter egg: Lights of Gloamport</h2>
+ <p>The main quest. It needs the power, all three Lantern Seals and at least one Grimoire, so do steps 1 to 5 on the <a href="#gloamport">Gloamport page</a> first. Then:</p>
+ <ol class="steps">
+  <li><b>Prepare.</b> Once the power is on, all three seals are lit and a Grimoire is built, the Cathedral bells ring.</li>
+  <li><b>The headline.</b> Upgrade any gun at the Soul Forge. The Gazette's press starts by itself and prints a late edition with a 3-digit ghost signal frequency. It's different every match.</li>
+  <li><b>The radios.</b> Tune the three radios to that frequency: one in the Blue Moth Lounge on Velvet Row, one in the Fish Market, and one in the dispatcher's booth in the Tram Depot. Each plays a broadcast and a ghost appears and points somewhere.</li>
+  <li><b>The sigils.</b> In the Veil, find the four hidden sigils the ghosts point at and light each one with your Moth Light. Some are high on walls and one is on a roof.</li>
+  <li><b>The idols.</b> Shoot the bubbles in the Cathedral moat with the Grimoire. Its tentacles drag up three Choir idols. Carry each one to the organ in the Cathedral. You walk slowly while carrying, so cover whoever has one.</li>
+  <li><b>The organ.</b> Moths flutter over the altar in a colour order. Stand on the organ pedals (crimson, gold, green, violet) in that order. With 4 players, all four pedals must be pressed within 5 seconds; with fewer, within 20. Get it wrong and a Drowned Deacon comes out, then you can try again.</li>
+  <li><b>The boat.</b> Sei's lantern boat sails down the crypt canal into the Undertow. Undead that touch it stop it, so clear the banks.</li>
+  <li><b>Boss: the Tidemother.</b> See below. Beat her for the ending and the rewards. The match keeps going afterwards.</li>
+ </ol>
+ <div class="guide" style="margin-top:24px">
+  <div>
+   <h3>Fighting the Tidemother</h3>
+   <ul class="where">
+    <li><b>Phase 1:</b> six giant tentacles burst from the pool. Shoot the three glowing suckers on each to sink it.</li>
+    <li><b>Phase 2:</b> she hides in the Veil and a Moth Mask surfaces in the arena. Take turns in the Veil lighting the four lantern pillars with the Moth Light while the rest of the team holds off the undead.</li>
+    <li><b>Phase 3:</b> her eye opens. Hit it with a Grimoire to hold it open for 6 seconds, and everyone shoots it.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Leaderboard</h3>
+   <p>The fastest Easter egg times have their own leaderboard. Open Leaderboards, press F, and pick Fastest Easter egg.</p>
+  </div>
+ </div>
+
+ <p class="next"><a href="#secrets">Next: Secrets →</a></p>
+</div>
+</section>
+
+<section class="band" id="s-gloamport-extras" data-page="secrets">
+<div class="wrap">
+ <h2>Gloamport secrets and side quests</h2>
+ <p>None of these are needed for the Easter egg. Tap one to open it.</p>
+ <div class="acc"><details><summary>Lantern Blade</summary><p>Everyone's own quest. Take an unlit spirit lantern from the shrine on the Cathedral island. Get 8 kills near the flame at the city end of each of the three bridges, then bring it back. Your ultimate does 20% more damage for the rest of the match.</p></details><details><summary>Lamplighter Golem</summary><p>In the Veil, light three dark gas lamps with your Moth Light: one on the Lantern Promenade, one in the Press District and one by the Market. Then use the red call box in the Plaza. The Golem walks with you for 90 seconds smashing undead. You can call it again every 3 rounds.</p></details><details><summary>Veil doors</summary><p>Two ink-sealed passages lead from the Press District and the Customs House into the Tram Depot. Break the seals in the Veil and they become free shortcuts.</p></details><details><summary>The Fifth Cup</summary><p>Five small stone moth statues are hidden around the city, a few of them up high. Knife all five and everyone can hold one more perk.</p></details><details><summary>Lucky Bottle Cap</summary><p>One bottle cap glints somewhere on the map each match. Pick it up for a free perk.</p></details><details><summary>Lucky Duck gallery</summary><p>On the Plaza's east side. Ring the bell, then shoot all 5 ducks in time. The Fate Crate's current spot lights up for everyone and you get points. Once a round.</p></details><details><summary>Ring Toss</summary><p>On the Plaza's west side, 250 a toss. Land 3 rings on gold pegs for a free perk, once per match (points if you already own every perk).</p></details><details><summary>Jazz records</summary><p>Find three records around the map and play them on the jukebox in the Blue Moth Lounge for a song.</p></details><details><summary>Gooper's song</summary><p>Squeeze all three Gooper plushies hidden on the map (two on the far west side, one in the east) to play Gooper's song.</p></details><details><summary>Case files and lantern logs</summary><p>Eight case files and three paper lanterns from Sei tell the story of what happened to Gloamport.</p></details><details><summary>Hidden stashes</summary><p>Five stashes, one per district, glint now and then. Each has points, ammo, a Chewer or a lore note, and whoever gets there first takes it.</p></details><details><summary>Tide, ferry and wheel</summary><p>The Sluice Wheel in the Plaza sets the tide: Auto, Hold Low or Hold High. The harbour ferry (500) and the Lantern Wheel on the pier (500) are safe rides for a breather. Every player also gets a sky lantern each round that slows undead under it.</p></details><details><summary>Traps</summary><p>The Neon Arc live rail in the Engine Shed and the Press Crusher in the Gazette cost 1,000 each and need power. They hurt you too, so step out of them.</p></details><details><summary>Red fuel drums</summary><p>Shoot a red drum to blow up nearby undead (you get the kill points). Drums can chain. Each one only blows once per match.</p></details></div>
+
+ <p class="next"><a href="#whitepine">Next: Whitepine →</a></p>
+</div>
+</section>
+
+<section class="band" id="s-whitepine" data-page="whitepine">
+<div class="wrap">
+ <h2>Whitepine Lake guide</h2>
+ <p>You start in the Lodge great hall. Doors are cheap near the Lodge and get pricier the further out you go, up to the Weather Station on the Ridge.</p>
+ <div class="tip">Whitepine's main Easter egg isn't in the game yet. Everything below is in now.</div>
+ <div class="guide">
+  <div>
+   <h3>Power</h3>
+   <p>The power switch is at the Sawmill. Throwing it opens the power shutters for free (including the Log Deck behind the Sawmill), starts the gondola, and turns on the Saw Line trap and most perks.</p>
+   <h3 style="margin-top:20px">Build the Sled Board shield</h3>
+   <p>Whitepine's shield is a toboggan cut down to a board. Each part is at one of its possible spots, picked at random each match:</p>
+   <ul class="where">
+    <li><b>Runners</b> (steel): the Cabin Row, the Fishing Camp, the Kennel Yard (on the sled by the fence), or the Boathouse.</li>
+    <li><b>Planks</b> (ash slats): the Fishing Camp, the Island, or the Gondola Station.</li>
+    <li><b>Rope</b> (hemp): the Guest Wing, the Kitchen, or the Boathouse.</li>
+   </ul>
+   <p>Ice fishing can also hand you a missing part. Build it at the crafting table in the Boathouse loft by holding E. After that it's free to take from the table.</p>
+  </div>
+  <div>
+   <h3>Feed Ghost the sled dog</h3>
+   <p>Ghost, the lead sled dog, sits at his kennel in the Kennel Yard. Kill undead near him and he swallows their souls as wisps. When he's had enough he howls and runs to the next spot: first the Kennel (12 kills), then the Island (16), then the Ridge (20), with a few more needed per extra player.</p>
+   <p>After the third spot the team digs at the dig site on the Island. From then on his pack runs with you and drags down undead now and then.</p>
+   <h3 style="margin-top:20px">Ice fishing and skates</h3>
+   <p>Five fishing holes, 500 a cast, one catch per hole per round for the whole team. Hold your ground while the line runs. Each hole has its own odds of ammo, points, a gun, a Chewer, a perk, a shield part, or a frozen undead that thaws next to you. Grab skates from the Boathouse rack to move faster on the lake ice.</p>
+  </div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>Gondola</h3><p>Needs power, 500 a trip. Pull the lever to ride between the base yard and the Ridge. You can shoot from the car but can't be hit while it moves. A few undead dig out of the snow when you arrive.</p></div>
+  <div class="card"><h3>Toboggan</h3><p>Free and one way, from the Ridge down to the Fishing Camp. You can shoot on the way down.</p></div>
+  <div class="card"><h3>Dinner Bell</h3><p>At the Fishing Camp, 1,500. A Warden under the lake slams the ice and kills every normal undead nearby. Bosses are only staggered.</p></div>
+  <div class="card"><h3>Saw Line</h3><p>At the Sawmill, needs power, 1,000. The head saws run for 20 seconds and kill undead in the gap. Standing in it hurts you too.</p></div>
+  <div class="card"><h3>Storm rounds</h3><p>Instead of hound rounds, a whiteout rolls down from the Ridge. You can barely see, and fast, thin undead come through the windows. Kill them all for a Full Reload.</p></div>
+  <div class="card"><h3>Lucky Pour</h3><p>A random perk machine with Spider's Silk Soda, Static Cherry, Bond Soda and Final Stand. It starts at the Fishing Camp and moves around.</p></div>
+ </div>
+
+ <p class="next"><a href="#gear">Next: Perks and gear →</a></p>
+</div>
+</section>
+<section class="band" id="s-heroes" data-page="gear">
+<div class="wrap">
+ <h2>Heroes</h2>
+ <p>Pick from 34 anime heroes, each with skills, a passive, an ultimate and their own aura. Rarer heroes have flashier effects. On the main menu, the hero card shows every ability with a live preview, so you can see what a move does before you play.</p>
+</div>
+</section>
+
+<section class="band" id="s-perks" data-page="gear">
+<div class="wrap">
+ <h2>Perks</h2>
+ <p>13 perk machines. Most need the power on. Buy one to keep its effect until you go down.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Perk</th><th>Cost</th><th>What it does</th></tr></thead>
+  <tbody id="perkrows"></tbody>
+ </table></div>
+</div>
+</section>
+
+<section class="band" id="s-powerups" data-page="gear">
+<div class="wrap">
+ <h2>Power-ups</h2>
+ <p>Killing undead can drop a power-up. Grab it within 26 seconds before it fades. After this update they drop less often and are spaced out.</p>
+ <div class="grid" id="pu"></div>
+</div>
+</section>
+
+<section class="band" id="s-chewers" data-page="gear">
+<div class="wrap">
+ <h2>Chewers</h2>
+ <p>Chocolate Chewers are one-use boosts from the Chewer Machine. You get up to three a round: the first is free, then 1,500, then 3,000 points. Prices go up every 10 rounds. You hold one at a time and keep it if you go down. Set up which Chewers you take into a match under Chewers, then My Packs.</p>
+ <div class="guide" style="margin-bottom:0"><figure><img class="shot" src="img/chewer.jpg" alt="The Chocolate Chewers vending machine" loading="lazy" style="max-height:420px;object-fit:cover"><figcaption>A Chewer Machine on Gloamport</figcaption></figure><div>
+ <div class="rar">
+  <div style="background:#b9bcc0">Common</div>
+  <div style="background:#4f9dff">Rare</div>
+  <div style="background:#b072ff">Epic</div>
+  <div style="background:#ffc24a">Legendary</div>
+  <div style="background:linear-gradient(90deg,#ff6b6b,#ffd56b,#6bff9e,#6bc8ff,#c86bff)">Mythic</div>
+  <div style="background:#e0263c;color:#fff">Secret</div>
+ </div></div></div>
+
+ <p class="next"><a href="#progress">Next: Progress and controls →</a></p>
+</div>
+</section>
+
+<section class="band" id="s-prestige" data-page="progress">
+<div class="wrap">
+ <h2>Prestige and XP</h2>
+ <div class="grid">
+  <div class="card"><h3>Prestige</h3><p>Hit the level cap and you can prestige from the menu: 10 prestiges, then Master Prestige up to level 1000. You keep your guns, attachments, camos and weapon levels. Classic Chewers relock until you level back up.</p></div>
+  <div class="card"><h3>Permanent Unlock tokens</h3><p>You get one token per prestige. Spend it in Barracks, Overview to keep a classic Chewer open through every future prestige. Master Prestige opens everything.</p></div>
+  <div class="card"><h3>Classic mode bonus</h3><p>Classic mode plays closer to the old-school rules and is harder, so it gives +25% account XP. Look for the green +25% XP tag.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="s-boards" data-page="progress">
+<div class="wrap">
+ <h2>Leaderboards</h2>
+ <p>Open Extras, then Leaderboards. Switch maps with <kbd>Q</kbd> and <kbd>E</kbd>, press <kbd>F</kbd> to change the filter, and <kbd>J</kbd> to jump to your own row. Your best run is pinned at the bottom.</p>
+ <div class="grid">
+  <div class="card"><h3>Ranking</h3><p>Highest round first. If two runs reach the same round, the faster one ranks higher. Time counts from the start of round 1, and solo pause time doesn't count.</p></div>
+  <div class="card"><h3>Filters</h3><p>Solo, Duo, Trio or Squad. Global or Friends. Highest round or fastest Easter egg. Standard or Classic.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="s-controls" data-page="progress">
+<div class="wrap">
+ <h2>Controls</h2>
+ <p>Every key can be changed in Options, then Keybinds, with a primary key, a second key and a controller button for each of 34 actions.</p>
+ <ol class="steps">
+  <li><b>Knife</b>: press <kbd>V</kbd> to lunge and stab the nearest undead.</li>
+  <li><b>Hero skills and ultimate</b>: shown on your hero card with their keys.</li>
+  <li><b>Chewers</b>: press <kbd>G</kbd> to eat the one you're holding.</li>
+  <li><b>Back</b>: <kbd>Backspace</kbd> or <kbd>B</kbd> on a controller closes menus.</li>
+ </ol>
+ <figure style="margin-top:20px;max-width:520px"><img class="shot" src="img/keybinds.jpg" alt="The Keybinds options screen" loading="lazy"><figcaption>Options, then Keybinds</figcaption></figure>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">Anime Rounds Zombie Fight on Roblox. This wiki covers the December 20, 2026 update. Some of these changes arrive with the next game update if you don't see them yet.</div></footer>
+
+<script>
+{
+const perks=[
+["Titan Tonic","2,500","Take far more hits: max health 150 to 250."],
+["Swift Sip Soda","3,000","Reload twice as fast and rebuild barriers faster."],
+["Second Wind","1,500","Solo: pick yourself back up (3 uses). Co-op: revive teammates twice as fast. Works without power."],
+["Double Trigger Drops","2,000","Fire 33% faster and every bullet hits twice as hard."],
+["Stride Soda","2,000","Move 7% faster, longer slides, and your gun comes up faster after a sprint."],
+["Packhorse Punch","4,000","Carry a third gun (lost if you go down)."],
+["Blast Slide Pop","2,000","Slide into the undead to set off a blast. Immune to explosions."],
+["Bullseye Berry Fizz","1,500","Aiming snaps to heads, tighter hip fire, less kick, heavier headshots."],
+["Spider's Silk Soda","4,000","Get hit and silk bursts out, sticking undead in place. Webbed undead fall to one melee."],
+["Static Cherry","2,000","Reloading sets off a shock. The emptier the mag, the bigger the blast."],
+["Spirit Tea","3,000","Hero skills recharge 25% faster, ultimate fills 30% faster."],
+["Final Stand","2,000","When down: keep your gun, bleed out 50% slower, and keep one perk of your choice when revived."],
+["Bond Soda","2,500","Your hero skills charge nearby teammates' ultimates."]
+];
+document.getElementById('perkrows').innerHTML=perks.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td></tr>`).join('');
+const pu=[
+["Full Reload","Every gun in the squad is refilled."],
+["Twin Points","Double points for 30 seconds."],
+["One Hit","Every undead dies in one hit for 30 seconds."],
+["Purge","Kills every undead on the map."],
+["Rebuild","Every window is boarded back up."],
+["Crate Frenzy","The Fate Crate costs 10 points for 30 seconds. Only drops once the crate has moved."],
+["Spirit Gatling","A minigun with no ammo limit for 30 seconds, for whoever grabs it."]
+];
+document.getElementById('pu').innerHTML=pu.map(p=>`<div class="card"><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join('');
+}
+</script>
+<script>
+{
+const views=[...document.querySelectorAll('[data-page]')];
+const links=[...document.querySelectorAll('nav a[data-to]')];
+const ids=links.map(a=>a.dataset.to);
+function show(){
+ let p=location.hash.slice(1);
+ if(!ids.includes(p))p='home';
+ views.forEach(v=>v.hidden=v.dataset.page!==p);
+ links.forEach(a=>{if(a.dataset.to===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
