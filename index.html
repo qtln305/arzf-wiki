@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Anime Rounds Zombie Fight wiki</title>
-<meta name="claude:search" content="A player wiki for the Roblox co-op zombies game Anime Rounds Zombie Fight, with real in-game screenshots. It has step-by-step map guides for Gloamport and Whitepine Lake, including the full Lights of Gloamport Easter egg, shield parts, quests and secrets, plus perks, power-ups, Chewers, prestige, leaderboards, controls and the December 20 update notes. Like a fan wiki or strategy guide.">
+<meta name="claude:search" content="A player wiki for the Roblox co-op zombies game Anime Rounds Zombie Fight, with real in-game screenshots. It has step-by-step map guides for Gloamport and Whitepine Lake, including top-down maps marking every shield part spot, Easter egg step, quest item and secret, the full Lights of Gloamport Easter egg, plus perks, power-ups, Chewers, prestige, leaderboards, controls and the December 20 update notes. Like a fan wiki or strategy guide.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
@@ -78,8 +78,17 @@ figcaption{color:var(--dim);font-size:14px;margin-top:6px}
 .go a:hover,.go a:focus-visible{border-color:var(--gold);outline:none}
 .go b{display:block;font-size:19px;margin-bottom:4px}.go span{color:var(--dim)}
 .acc{display:grid;gap:12px;max-width:820px;margin-top:20px}
+.map{margin:18px 0 8px}.map img{border-radius:10px;border:1px solid var(--line)}
+.guide:has(>figure.map){grid-template-columns:1fr}
+.map figcaption:has(.mk){display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;line-height:1.5}
+.mk{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 5px;border-radius:13px;background:var(--c);color:#111;font:800 12px "Nunito Sans",sans-serif;border:2px solid #fff;vertical-align:middle;margin-right:3px}
+.mk[style*="e63946"],.mk[style*="457be6"],.mk[style*="9b5de5"],.mk[style*="2a9d8f"],.mk[style*="f77f00"],.mk[style*="f06292"]{color:#fff}
+h3.sub{font-size:34px;margin:8px 0 16px}
+table.key td:first-child{width:58px}
+.where .mk,.steps .mk{margin-right:4px}
+
 details{background:var(--card);border-radius:10px;padding:0 22px}
-summary{cursor:pointer;font-weight:800;font-size:18px;padding:16px 0;min-height:44px}
+summary{cursor:pointer;font-weight:800;font-size:18px;padding:16px 0;min-height:44px;display:list-item}
 summary:focus-visible{outline:2px solid var(--gold)}
 details p{color:var(--dim);margin:0 0 18px}
 .next{margin-top:48px}.next a{display:inline-block;background:var(--gold);color:#fff;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:8px}
@@ -186,62 +195,85 @@ footer{background:#050303;color:var(--dim);font-size:14px}
 <section class="band" id="s-gloamport" data-page="gloamport">
 <div class="wrap">
  <h2>Gloamport guide</h2>
- <p>You start in Rainfall Plaza. The map rings the Choir Cathedral, which sits on an island in a moat in the middle. Here's everything you can build, unlock and find, roughly in the order a team does it.</p>
+ <p>You start in Rainfall Plaza at the south end of the map. The Choir Cathedral sits on an island in a moat in the middle, with bridges to the east, south and west. Every map on this page is drawn from the game's own map, seen from above with north at the top. Tap a map to open it full size.</p>
+ <figure class="map"><a href="img/maps/gp_overview.jpg"><img src="img/maps/gp_overview.jpg" alt="Top-down map of Gloamport with the start, power, perks, Fate Crate spots and Chewer machines marked" loading="lazy"></a>
+ <figcaption><span class="mk" style="--c:#f0f0f0">▶</span> start <span class="mk" style="--c:#f4b942">P</span> power switch <span class="mk" style="--c:#f4b942">F</span> Soul Forge <span class="mk" style="--c:#457be6">K</span> perk machine <span class="mk" style="--c:#457be6">LP</span> Lucky Pour spot <span class="mk" style="--c:#f77f00">?</span> Fate Crate spot <span class="mk" style="--c:#f06292">CH</span> Chewer Machine <span class="mk" style="--c:#2a9d8f">T</span> teleporter <span class="mk" style="--c:#2a9d8f">FY</span> ferry landing <span class="mk" style="--c:#9b5de5">M</span> Moth Mask stand</figcaption></figure>
 
  <div class="guide">
   <div>
    <h3>1. Turn on the power</h3>
-   <p>The Main Breaker is on the north wall of the No. 2 Engine Shed in the Tram Depot. Two routes lead there: east through the Market Passage, Fish Market, Cannery and Customs House (about 3,750 points of doors), or west through Velvet Row, the Speakeasy and Press Street (about 4,500).</p>
-   <p>Power turns on most perk machines, the traps and the teleporter. The teleporter pad in the Depot yard sends you back to the Plaza.</p>
+   <p>The Main Breaker <span class="mk" style="--c:#f4b942">P</span> is on the north wall of the Engine Sheds, at the top right of the Tram Depot. Two routes lead there from the Plaza: east through the Market Passage, the Harbor Docks, the Cannery and the Customs House (about 3,750 points of doors), or west through Velvet Row, the Speakeasy and Press Street (about 4,500).</p>
+   <p>Power turns on most perk machines, both traps and the teleporter <span class="mk" style="--c:#2a9d8f">T</span>. The teleporter pad in the north-west of the Depot sends you back to the Plaza, then needs 30 seconds to recharge.</p>
   </div>
   <div>
    <h3>2. Walk the Veil</h3>
-   <p>Moth Mask stands are on the Lantern Promenade, Velvet Row, the Harbor Docks and in the Press District. Put on a mask to step into the spirit side of the city for 30 seconds or 3 hits. You can't use guns there, but your Moth Light dazes undead and lights up hidden things. You snap back to where you put the mask on.</p>
-   <p>A lot of the map's secrets only show up in the Veil.</p>
+   <p>There are four Moth Mask stands <span class="mk" style="--c:#9b5de5">M</span>: on the Lantern Promenade (west side), at the south end of Press Street, at the north end of Velvet Row by the Speakeasy, and in the south-west of the Harbor Docks. Put on a mask to step into the spirit side of the city for 30 seconds or 3 hits. A stand recharges every 2 rounds.</p>
+   <p>You can't use guns in the Veil. Your Moth Light (fire button) dazes undead for 3 seconds in a cone about 20 studs ahead, and lights up hidden things: sigils, gas lamps and the Gazette page. You snap back to where you put the mask on.</p>
+  </div>
+ </div>
+
+ <h3 class="sub">3. Build the Harbor Door shield</h3>
+ <div class="guide">
+  <figure class="map"><a href="img/maps/gp_shield.jpg"><img src="img/maps/gp_shield.jpg" alt="Gloamport map with the 9 possible shield part spots marked" loading="lazy"></a>
+  <figcaption>Each part is at <b>one</b> of its 3 spots, picked at random every match. Check all three.</figcaption></figure>
+  <div>
+   <table class="key stack"><thead><tr><th>Mark</th><th>Part</th><th>Where exactly</th></tr></thead><tbody>
+    <tr><td><span class="mk" style="--c:#e63946">P1</span></td><td>Door panel</td><td>Tram Depot, on the back platform along the north wall, middle of the depot</td></tr>
+    <tr><td><span class="mk" style="--c:#e63946">P2</span></td><td>Door panel</td><td>Market Passage: the south-east corner of Rainfall Plaza, by the doorway east into the Harbor Docks</td></tr>
+    <tr><td><span class="mk" style="--c:#e63946">P3</span></td><td>Door panel</td><td>Velvet Row, east side of the street, about halfway down</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">L1</span></td><td>Ship's lantern</td><td>Inside the Blue Moth Lounge, among the tables in front of the stage</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">L2</span></td><td>Ship's lantern</td><td>Harbor Docks, south-west of the big fish stall in the middle of the docks</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">L3</span></td><td>Ship's lantern</td><td>Tram Depot back platform, east of P1, where the Engine Sheds begin</td></tr>
+    <tr><td><span class="mk" style="--c:#2a9d8f">S1</span></td><td>Carry straps</td><td>Gazette press hall, along its east wall near the south end</td></tr>
+    <tr><td><span class="mk" style="--c:#2a9d8f">S2</span></td><td>Carry straps</td><td>Customs House yard, between the two big warehouses, just south of the green seal altar</td></tr>
+    <tr><td><span class="mk" style="--c:#2a9d8f">S3</span></td><td>Carry straps</td><td>Choir Cathedral, south-east corner inside the walls</td></tr>
+   </tbody></table>
+   <p style="margin-top:14px">Take all three to the crafting table <span class="mk" style="--c:#f0f0f0">W</span> against the west shopfronts in the middle of Velvet Row and <b>hold E</b> to build. After that anyone can take a shield for free from the table, and grab a new one when theirs breaks (it has 1,500 health).</p>
+   <div class="tip">The shield blocks hits from behind and you can bash with it. Bless it at the anvil <span class="mk" style="--c:#9b5de5">A</span> next to the jukebox in the Blue Moth Lounge while you're in the Veil, and every bash lets out a lantern burst (3,000 damage around you, every 8 seconds).</div>
+  </div>
+ </div>
+
+ <h3 class="sub">4. Light the three Lantern Seals</h3>
+ <div class="guide">
+  <figure class="map"><a href="img/maps/gp_seals.jpg"><img src="img/maps/gp_seals.jpg" alt="Gloamport map with the Lantern Seal steps numbered 1 to 7" loading="lazy"></a>
+  <figcaption>Numbers follow the steps on the right. <span class="mk" style="--c:#9b5de5">M</span> = Moth Mask stand.</figcaption></figure>
+  <div>
+   <p>Each seal is a Choir ritual. Bring its item to its altar, then stand in the ring for 60 seconds while undead and Ink Crawlers pour in. The timer only runs while someone is within about 26 studs of the altar. Everyone gets 500 points per seal, and all three seals open the Cathedral. If you go down while carrying an item, it goes back to where you found it.</p>
+   <ol class="steps">
+    <li><b><span class="mk" style="--c:#f06292">1</span> Pearl brooch.</b> Put on a Moth Mask and walk up to the stage in the Blue Moth Lounge. Odette the singer's ghost walks off toward her dressing room. Stay close: she waits whenever you fall more than about 16 studs behind.</li>
+    <li><b><span class="mk" style="--c:#f06292">2</span></b> Her dressing room is in the south-west corner behind the Lounge (the Orpheon Theater's back room). The pearl brooch appears there. Pick it up.</li>
+    <li><b><span class="mk" style="--c:#f06292">3</span> Pink altar.</b> In the ring on Velvet Row, just south of the Speakeasy. Place the brooch and hold the ring.</li>
+    <li><b><span class="mk" style="--c:#2a9d8f">4</span> Ship's bell.</b> Look up at the dock crane on the east quay of the Harbor Docks. Shoot its hook (it takes a few magazines). The crate drops straight down onto the quay. Smash it and take the rusted ship's bell.</li>
+    <li><b><span class="mk" style="--c:#2a9d8f">5</span> Green altar.</b> In the Customs House yard, between the two warehouses.</li>
+    <li><b><span class="mk" style="--c:#f4b942">6</span> Printing plate.</b> Three press levers stand along the east side of the Gazette press hall, 20 studs apart. Pull all three within 10 seconds of the first. In co-op put one player on each; solo, start at one end and run. The press spits out the plate.</li>
+    <li><b><span class="mk" style="--c:#f4b942">7</span> Amber altar.</b> In the ring in the middle of Press Street, east of the Gazette.</li>
+   </ol>
+  </div>
+ </div>
+
+ <h3 class="sub">5. The Inkbound Grimoire</h3>
+ <div class="guide">
+  <figure class="map"><a href="img/maps/gp_grimoire.jpg"><img src="img/maps/gp_grimoire.jpg" alt="Gloamport map with the three Grimoire pages, the bookbinder's desk and the Ink Wells marked" loading="lazy"></a>
+  <figcaption><span class="mk" style="--c:#00c8dc">1</span>–<span class="mk" style="--c:#00c8dc">3</span> pages <span class="mk" style="--c:#f0f0f0">D</span> bookbinder's desk <span class="mk" style="--c:#457be6">I</span> Ink Well <span class="mk" style="--c:#9b5de5">M</span> Moth Mask stand</figcaption></figure>
+  <div>
+   <p>Gloamport's wonder weapon. Collect the three pages in any order:</p>
+   <ol class="steps">
+    <li><b><span class="mk" style="--c:#00c8dc">1</span> Under the stage.</b> Search the hatch in the floor of the Blue Moth Lounge stage.</li>
+    <li><b><span class="mk" style="--c:#00c8dc">2</span> Cargo net.</b> A net hangs high over the east quay, level with the Cannery. Shoot it down and the page lands on the quay below.</li>
+    <li><b><span class="mk" style="--c:#00c8dc">3</span> Gazette ledge.</b> High on the Gazette's east wall above Press Street. It's only there while you're in the Veil, so put on a mask at the stand at the south end of Press Street.</li>
+   </ol>
+   <p style="margin-top:14px">Bring all three to the bookbinder's desk <span class="mk" style="--c:#f0f0f0">D</span> in the south-west corner of the Gazette press hall and stay within about 30 studs of it for 60 seconds. Then every player can take a Grimoire from the desk, and it joins the Fate Crate too.</p>
+   <p>Firing sends an ink tentacle that grabs undead along your aim. The alt key throws an ink pool (radius 10) that slows everything in it for 8 seconds. Upgrade it at the Soul Forge for the Abyssal Opus, which grabs three and opens a whirlpool.</p>
+   <div class="tip">Ink Wells <span class="mk" style="--c:#457be6">I</span>: north end of Press Street, the east side of the Cannery, and the south end of Velvet Row. Get 20 kills within about 16 studs of each. When all three are full, every Grimoire grabs two at once and its ink pools last 14 seconds.</div>
   </div>
  </div>
 
  <div class="guide">
-  <div>
-   <h3>3. Build the Harbor Door shield</h3>
-   <p>Three parts are hidden around the map. Each part is at one of three spots, picked at random every match, so check them all.</p>
-   <ul class="where">
-    <li><b>Door panel</b> (a broken red harbour door section): Tram Depot yard, the Market Passage, or Velvet Row.</li>
-    <li><b>Ship's lantern</b> (brass): Velvet Row, the Harbor Docks, or the Engine Shed.</li>
-    <li><b>Carry straps</b> (leather with a grip bar): the Press District, the Harbor Docks, or the Cathedral island.</li>
-   </ul>
-   <p>Take them to the crafting table against the west shopfronts on Velvet Row and <b>hold E</b> to build. After that, anyone can take a shield for free from the table, and grab a new one when theirs breaks.</p>
-   <div class="tip">The shield blocks hits from behind and you can bash with it. Bless it at the anvil next to the jukebox in the Blue Moth Lounge while you're in the Veil, and every bash lets out a lantern burst.</div>
-  </div>
-  <div>
-   <h3>4. Light the three Lantern Seals</h3>
-   <p>Each seal is a Choir ritual. Find its item, place it on the altar, then stand in the ring for 60 seconds while undead and Ink Crawlers pour in. Everyone gets 500 points per seal. All three seals open the Cathedral.</p>
-   <ul class="where">
-    <li><b>Pearl brooch</b> (pink altar, Speakeasy): in the Veil, follow Odette the singer's ghost to her dressing room in the Orpheon Theater. She waits for you if you fall behind.</li>
-    <li><b>Ship's bell</b> (green altar, Customs House): shoot the docks crane's hook loose, then smash the crate it drops.</li>
-    <li><b>Printing plate</b> (amber altar, Press District): pull the 3 press levers in the Gazette within 10 seconds.</li>
-   </ul>
-  </div>
- </div>
-
- <div class="guide">
-  <div>
-   <h3>5. The Inkbound Grimoire</h3>
-   <p>Gloamport's wonder weapon. Collect three pages:</p>
-   <ul class="where">
-    <li>Under the Blue Moth Lounge stage: search the hatch.</li>
-    <li>In the docks crane's cargo net: shoot it down.</li>
-    <li>On the Gazette ledge: only there in the Veil.</li>
-   </ul>
-   <p>Bring all three to the bookbinder's desk in the Press District and defend it for 60 seconds. Then every player can take a Grimoire from the desk, and it joins the Fate Crate too.</p>
-   <p>Firing sends an ink tentacle that grabs undead along your aim. The alt key throws an ink pool that slows everything in it. Upgrade it at the Soul Forge for the Abyssal Opus, which grabs three and opens a whirlpool.</p>
-   <div class="tip">Fill all three Ink Wells (Velvet Row, the Cannery and the Press District) by getting 20 kills next to each. Every Grimoire then grabs two at once and its ink pools last longer.</div>
-  </div>
   <div>
    <h3>6. Upgrade at the Soul Forge</h3>
-   <p>The Soul Forge is in the Choir Cathedral. Pay, it takes the gun you're holding and forges it, then grab the upgraded gun back before it's gone. Pay again on an upgraded gun to re-forge it for a different ammo effect. The Cathedral also has five perks.</p>
-   <figure style="margin-top:14px"><img class="shot" src="img/perk.jpg" alt="Second Wind perk machine" loading="lazy"><figcaption>A perk machine on Gloamport</figcaption></figure>
+   <p>The Soul Forge <span class="mk" style="--c:#f4b942">F</span> is at the north end of the Choir Cathedral, in front of the altar. It costs 5,000: it takes the gun you're holding and forges it, then grab the upgraded gun back before it's gone. Pay 2,500 on an upgraded gun to re-forge it for a different ammo effect. The Cathedral also has perks along its east side.</p>
   </div>
+  <figure><img class="shot" src="img/perk.jpg" alt="Second Wind perk machine" loading="lazy"><figcaption>A perk machine on Gloamport</figcaption></figure>
  </div>
 
  <p class="next"><a href="#easter-egg">Next: Easter egg →</a></p>
@@ -251,29 +283,36 @@ footer{background:#050303;color:var(--dim);font-size:14px}
 <section class="band" id="s-easter-egg" data-page="easter-egg">
 <div class="wrap">
  <h2>Easter egg: Lights of Gloamport</h2>
- <p>The main quest. It needs the power, all three Lantern Seals and at least one Grimoire, so do steps 1 to 5 on the <a href="#gloamport">Gloamport page</a> first. Then:</p>
- <ol class="steps">
-  <li><b>Prepare.</b> Once the power is on, all three seals are lit and a Grimoire is built, the Cathedral bells ring.</li>
-  <li><b>The headline.</b> Upgrade any gun at the Soul Forge. The Gazette's press starts by itself and prints a late edition with a 3-digit ghost signal frequency. It's different every match.</li>
-  <li><b>The radios.</b> Tune the three radios to that frequency: one in the Blue Moth Lounge on Velvet Row, one in the Fish Market, and one in the dispatcher's booth in the Tram Depot. Each plays a broadcast and a ghost appears and points somewhere.</li>
-  <li><b>The sigils.</b> In the Veil, find the four hidden sigils the ghosts point at and light each one with your Moth Light. Some are high on walls and one is on a roof.</li>
-  <li><b>The idols.</b> Shoot the bubbles in the Cathedral moat with the Grimoire. Its tentacles drag up three Choir idols. Carry each one to the organ in the Cathedral. You walk slowly while carrying, so cover whoever has one.</li>
-  <li><b>The organ.</b> Moths flutter over the altar in a colour order. Stand on the organ pedals (crimson, gold, green, violet) in that order. With 4 players, all four pedals must be pressed within 5 seconds; with fewer, within 20. Get it wrong and a Drowned Deacon comes out, then you can try again.</li>
-  <li><b>The boat.</b> Sei's lantern boat sails down the crypt canal into the Undertow. Undead that touch it stop it, so clear the banks.</li>
+ <p>The main quest. You need the power on, all three Lantern Seals lit and at least one Grimoire built, so do steps 1 to 5 on the <a href="#gloamport">Gloamport page</a> first. When all three are done the Cathedral bells ring. Then follow the marks on this map in order.</p>
+ <figure class="map"><a href="img/maps/gp_ee.jpg"><img src="img/maps/gp_ee.jpg" alt="Gloamport map with every Easter egg location marked: Soul Forge, headline board, three radios, four sigils, idol bubbles, organ and crypt hatch" loading="lazy"></a>
+ <figcaption><span class="mk" style="--c:#f4b942">P</span> power <span class="mk" style="--c:#f4b942">F</span> Soul Forge <span class="mk" style="--c:#f4b942">H</span> headline board <span class="mk" style="--c:#6abe30">R1</span>–<span class="mk" style="--c:#6abe30">R3</span> radios <span class="mk" style="--c:#9b5de5">S1</span>–<span class="mk" style="--c:#9b5de5">S4</span> sigils (Veil only) <span class="mk" style="--c:#00c8dc">B</span> idol bubbles <span class="mk" style="--c:#e63946">O</span> organ <span class="mk" style="--c:#e63946">C</span> crypt hatch</figcaption></figure>
+ <ol class="steps" style="margin-top:24px">
+  <li><b>The headline.</b> Upgrade any gun at the Soul Forge <span class="mk" style="--c:#f4b942">F</span>. The Gazette's press starts by itself, and the board <span class="mk" style="--c:#f4b942">H</span> high on the north wall of the Gazette press hall reads <i>LATE EDITION, GHOST SIGNAL ON ### KC</i>. Write the number down: it's 3 digits and different every match.</li>
+  <li><b>The radios.</b> Walk up to each radio (within about 16 studs) and tune it to that number. <span class="mk" style="--c:#6abe30">R1</span> is in the north end of the Blue Moth Lounge, <span class="mk" style="--c:#6abe30">R2</span> is on the fish stall in the middle of the Harbor Docks, and <span class="mk" style="--c:#6abe30">R3</span> is in the dispatcher's booth in the north-west corner of the Tram Depot. The static clears when you hit the right number. Then it plays a broadcast for about 14 seconds and a ghost appears and points: R1's ghost points at sigil 1, R2's at sigil 2, and R3's at sigils 3 and 4.</li>
+  <li><b>The sigils.</b> Put on a Moth Mask. The four sigils only show in the Veil, and all of them are up high. Light each one with the Moth Light; a coloured moth flutters out.
+   <ul class="where" style="margin-top:8px">
+    <li><span class="mk" style="--c:#9b5de5">S1</span> High on the west wall of the Blue Moth Lounge, above the stage.</li>
+    <li><span class="mk" style="--c:#9b5de5">S2</span> On the east quay, level with the Cannery, about 9 studs up.</li>
+    <li><span class="mk" style="--c:#9b5de5">S3</span> Up in the Tram Depot roof, above the tracks near the Engine Sheds.</li>
+    <li><span class="mk" style="--c:#9b5de5">S4</span> On the Gazette's roof edge, looking down on Press Street. This is the roof one.</li>
+   </ul></li>
+  <li><b>The idols.</b> Three spots in the moat start to bubble <span class="mk" style="--c:#00c8dc">B</span>: by the east, south and west bridges. Fire the Grimoire at each one and its tentacle drags a Choir idol onto the bank. Pick it up and carry it to the organ <span class="mk" style="--c:#e63946">O</span> at the north end of the Cathedral. You walk at about half speed and an Ink Crawler comes for you every 4 seconds, so have the team cover the carrier. If the carrier goes down, the idol goes back to the bank.</li>
+  <li><b>The organ.</b> With all three idols placed, use the organ console to start. Moths flutter over the altar in a colour order. Four pedals stand in a row in front of the organ: crimson, gold, green and violet. Stand on them in the moths' order. With 4 players, all four must be pressed within 5 seconds of the first, so put one player on each. With fewer players you have 20 seconds. A wrong pedal or running out of time brings out a Drowned Deacon just south of the organ; kill it and use the console again for a new order.</li>
+  <li><b>The boat.</b> The crypt hatch <span class="mk" style="--c:#e63946">C</span> in the middle of the Cathedral floor opens and Sei's lantern boat sails down the canal into the Undertow at walking pace. Any undead within about 9 studs of the boat stops it, and undead keep spawning ahead of it, so clear the banks in front. When it arrives, everyone's ultimate is fully charged.</li>
   <li><b>Boss: the Tidemother.</b> See below. Beat her for the ending and the rewards. The match keeps going afterwards.</li>
  </ol>
  <div class="guide" style="margin-top:24px">
   <div>
    <h3>Fighting the Tidemother</h3>
    <ul class="where">
-    <li><b>Phase 1:</b> six giant tentacles burst from the pool. Shoot the three glowing suckers on each to sink it.</li>
-    <li><b>Phase 2:</b> she hides in the Veil and a Moth Mask surfaces in the arena. Take turns in the Veil lighting the four lantern pillars with the Moth Light while the rest of the team holds off the undead.</li>
-    <li><b>Phase 3:</b> her eye opens. Hit it with a Grimoire to hold it open for 6 seconds, and everyone shoots it.</li>
+    <li><b>Phase 1:</b> six giant tentacles burst from the pool. Shoot the three glowing suckers on each to sink it. A single hero skill can only take half a sucker, so mix in gunfire.</li>
+    <li><b>Phase 2:</b> she hides in the Veil and a Moth Mask surfaces in the arena. Take turns in the Veil lighting the four lantern pillars around the arena with the Moth Light while the rest of the team holds off the undead.</li>
+    <li><b>Phase 3:</b> her eye opens. Hit it with a Grimoire to hold it open for 6 seconds, and everyone shoots it. Skills and ultimates only take a small slice of the eye each, so guns do the real damage here.</li>
    </ul>
   </div>
   <div>
    <h3>Leaderboard</h3>
-   <p>The fastest Easter egg times have their own leaderboard. Open Leaderboards, press F, and pick Fastest Easter egg.</p>
+   <p>The fastest Easter egg times have their own leaderboard. Open Leaderboards, press F, and pick Fastest Easter egg. Time counts from the start of round 1.</p>
   </div>
  </div>
 
@@ -284,8 +323,44 @@ footer{background:#050303;color:var(--dim);font-size:14px}
 <section class="band" id="s-gloamport-extras" data-page="secrets">
 <div class="wrap">
  <h2>Gloamport secrets and side quests</h2>
- <p>None of these are needed for the Easter egg. Tap one to open it.</p>
- <div class="acc"><details><summary>Lantern Blade</summary><p>Everyone's own quest. Take an unlit spirit lantern from the shrine on the Cathedral island. Get 8 kills near the flame at the city end of each of the three bridges, then bring it back. Your ultimate does 20% more damage for the rest of the match.</p></details><details><summary>Lamplighter Golem</summary><p>In the Veil, light three dark gas lamps with your Moth Light: one on the Lantern Promenade, one in the Press District and one by the Market. Then use the red call box in the Plaza. The Golem walks with you for 90 seconds smashing undead. You can call it again every 3 rounds.</p></details><details><summary>Veil doors</summary><p>Two ink-sealed passages lead from the Press District and the Customs House into the Tram Depot. Break the seals in the Veil and they become free shortcuts.</p></details><details><summary>The Fifth Cup</summary><p>Five small stone moth statues are hidden around the city, a few of them up high. Knife all five and everyone can hold one more perk.</p></details><details><summary>Lucky Bottle Cap</summary><p>One bottle cap glints somewhere on the map each match. Pick it up for a free perk.</p></details><details><summary>Lucky Duck gallery</summary><p>On the Plaza's east side. Ring the bell, then shoot all 5 ducks in time. The Fate Crate's current spot lights up for everyone and you get points. Once a round.</p></details><details><summary>Ring Toss</summary><p>On the Plaza's west side, 250 a toss. Land 3 rings on gold pegs for a free perk, once per match (points if you already own every perk).</p></details><details><summary>Jazz records</summary><p>Find three records around the map and play them on the jukebox in the Blue Moth Lounge for a song.</p></details><details><summary>Gooper's song</summary><p>Squeeze all three Gooper plushies hidden on the map (two on the far west side, one in the east) to play Gooper's song.</p></details><details><summary>Case files and lantern logs</summary><p>Eight case files and three paper lanterns from Sei tell the story of what happened to Gloamport.</p></details><details><summary>Hidden stashes</summary><p>Five stashes, one per district, glint now and then. Each has points, ammo, a Chewer or a lore note, and whoever gets there first takes it.</p></details><details><summary>Tide, ferry and wheel</summary><p>The Sluice Wheel in the Plaza sets the tide: Auto, Hold Low or Hold High. The harbour ferry (500) and the Lantern Wheel on the pier (500) are safe rides for a breather. Every player also gets a sky lantern each round that slows undead under it.</p></details><details><summary>Traps</summary><p>The Neon Arc live rail in the Engine Shed and the Press Crusher in the Gazette cost 1,000 each and need power. They hurt you too, so step out of them.</p></details><details><summary>Red fuel drums</summary><p>Shoot a red drum to blow up nearby undead (you get the kill points). Drums can chain. Each one only blows once per match.</p></details></div>
+ <p>None of these are needed for the Easter egg. The letters match the map.</p>
+ <figure class="map"><a href="img/maps/gp_secrets.jpg"><img src="img/maps/gp_secrets.jpg" alt="Gloamport map with moth statues, jazz records, Gooper plushies, bottle cap spots, hidden stashes, gas lamps and Lantern Blade flames marked" loading="lazy"></a>
+ <figcaption><span class="mk" style="--c:#9b5de5">M</span> moth statue <span class="mk" style="--c:#f4b942">R</span> jazz record <span class="mk" style="--c:#f4b942">J</span> jukebox <span class="mk" style="--c:#6abe30">G</span> Gooper plushie <span class="mk" style="--c:#f0f0f0">C</span> bottle cap spot <span class="mk" style="--c:#457be6">H</span> hidden stash <span class="mk" style="--c:#f77f00">L</span> gas lamp (Veil) <span class="mk" style="--c:#f77f00">X</span> Golem call box <span class="mk" style="--c:#e63946">F</span> bridge flame <span class="mk" style="--c:#e63946">BS</span> Lantern Blade shrine</figcaption></figure>
+ <div class="acc">
+  <details><summary>The Fifth Cup (moth statues <span class="mk" style="--c:#9b5de5">M</span>)</summary><p>Knife all five small stone moth statues and everyone can hold one more perk. They're in the south-east corner inside the Cathedral; the south-west corner of the Gazette press hall; the east quay by the Harbor Docks, right at the water's edge; up high at the south end of Velvet Row; and up high in the middle of Rainfall Plaza.</p></details>
+  <details><summary>Jazz records (<span class="mk" style="--c:#f4b942">R</span>, <span class="mk" style="--c:#f4b942">J</span>)</summary><p>Three records: on the south side of the Engine Sheds in the Tram Depot, in the north-east of the Harbor Docks next to the Cannery, and on the west side of Rainfall Plaza. Play them on the jukebox in the south-east corner of the Blue Moth Lounge for a song.</p></details>
+  <details><summary>Gooper's song (<span class="mk" style="--c:#6abe30">G</span>)</summary><p>Squeeze all three Gooper plushies: one by the west wall of the Gazette press hall, one beside the Blue Moth Lounge stage on its west side, and one on the east quay outside the Customs House.</p></details>
+  <details><summary>Lucky Bottle Cap (<span class="mk" style="--c:#f0f0f0">C</span>)</summary><p>One cap glints at one of six spots each match: the Lantern Promenade, the north wall of the Engine Sheds, the north end of Press Street, the quay by the pier, the south end of Press Street, or the south-east corner of Rainfall Plaza. It glints every 18 seconds or so. Pick it up for a free perk.</p></details>
+  <details><summary>Hidden stashes (<span class="mk" style="--c:#457be6">H</span>)</summary><p>Five stashes, one per district: the north wall of the Tram Depot, the south end of Press Street, the south end of Velvet Row, the south edge of the Harbor Docks, and the far south end of Rainfall Plaza. They glint every 14 seconds or so. Hold to search: points, ammo, a Chewer or a lore note. Whoever gets there first takes it, once per match.</p></details>
+  <details><summary>Lamplighter Golem (<span class="mk" style="--c:#f77f00">L</span>, <span class="mk" style="--c:#f77f00">X</span>)</summary><p>In the Veil, light three dark gas lamps up on their posts with your Moth Light: the south-west of the Harbor Docks, the south end of Press Street, and the west side of the Lantern Promenade. Then use the red call box in Rainfall Plaza, just north of the start. The Golem walks with you for 90 seconds smashing undead. You can call it again every 3 rounds.</p></details>
+  <details><summary>Lantern Blade (<span class="mk" style="--c:#e63946">BS</span>, <span class="mk" style="--c:#e63946">F</span>)</summary><p>Everyone's own quest. Take an unlit spirit lantern from the shrine in the north-west corner inside the Cathedral. Get 8 kills within about 18 studs of the flame at the city end of each bridge (east, south and west), then bring it back to the shrine. Your ultimate does 20% more damage for the rest of the match.</p></details>
+  <details><summary>Veil doors</summary><p>Two ink-sealed passages run toward the middle of the map and on north to the Tram Depot: one from the east side of Press Street and one from the west side of the Customs House. Break the seals from inside the Veil and they become free shortcuts for everyone.</p></details>
+  <details><summary>Lucky Duck gallery and Ring Toss</summary><p>Both are on the Lantern Promenade, either side of the path south of the Cathedral. The gallery is on the east side: ring the bell, then knock down all 5 ducks within 10 seconds. The Fate Crate's current spot lights up for everyone and you get 500 points, once a round. Ring Toss is on the west side, 250 a toss. Land 3 rings on gold pegs for a free perk, once per match (points if you already own every perk).</p></details>
+  <details><summary>Tide, ferry and wheel</summary><p>The Sluice Wheel on the east side of the Lantern Promenade sets the tide: Auto, Hold Low or Hold High. The harbour ferry (500) stops at the Cathedral's north and south gates, Velvet Row and the Harbor Docks quay. Some stops only open at high tide. Ring the bell on the landing and it takes everyone on the pad to the next open stop. The Lantern Wheel (500) at the end of the pier is a safe 36-second ride for a breather. Every player also gets a sky lantern each round that slows undead under it.</p></details>
+  <details><summary>Traps</summary><p>The Neon Arc live rail is in the Tram Depot, west of the Engine Sheds. The Press Crusher is at the north end of the Gazette press hall. Each costs 1,000, needs power and runs for 25 seconds. They hurt you too, so step out of them.</p></details>
+  <details><summary>Red fuel drums</summary><p>Shoot a red drum to blow up nearby undead (you get the kill points). Drums can chain. Each one only blows once per match.</p></details>
+ </div>
+ <h3 class="sub" style="margin-top:40px">Case files and lantern logs</h3>
+ <div class="guide">
+  <figure class="map"><a href="img/maps/gp_story.jpg"><img src="img/maps/gp_story.jpg" alt="Gloamport map with the 8 case files and 3 lantern logs marked" loading="lazy"></a>
+  <figcaption><span class="mk" style="--c:#f0f0f0">K</span> case file <span class="mk" style="--c:#f77f00">N</span> lantern log</figcaption></figure>
+  <div>
+   <p>Eight case files from Detective Hal Vance and three paper lanterns from Sei tell the story of what happened to Gloamport.</p>
+   <ul class="where">
+    <li><span class="mk" style="--c:#f0f0f0">K1</span> Tram Depot, dispatcher's booth in the north-west corner</li>
+    <li><span class="mk" style="--c:#f0f0f0">K2</span> Engine Sheds, east end</li>
+    <li><span class="mk" style="--c:#f0f0f0">K3</span> Press Street, south half, by the Gazette wall</li>
+    <li><span class="mk" style="--c:#f0f0f0">K4</span> Gazette press hall, south-west corner by the bookbinder's desk</li>
+    <li><span class="mk" style="--c:#f0f0f0">K5</span> Choir Cathedral, north-west corner</li>
+    <li><span class="mk" style="--c:#f0f0f0">K6</span> Harbor Docks, just south of the Cannery</li>
+    <li><span class="mk" style="--c:#f0f0f0">K7</span> Blue Moth Lounge, by the stage</li>
+    <li><span class="mk" style="--c:#f0f0f0">K8</span> Lantern Promenade, east side</li>
+    <li><span class="mk" style="--c:#f77f00">N1</span> Press Street, north end</li>
+    <li><span class="mk" style="--c:#f77f00">N2</span> East quay, by the pier</li>
+    <li><span class="mk" style="--c:#f77f00">N3</span> Rainfall Plaza, south-east corner</li>
+   </ul>
+  </div>
+ </div>
 
  <p class="next"><a href="#whitepine">Next: Whitepine →</a></p>
 </div>
@@ -294,36 +369,75 @@ footer{background:#050303;color:var(--dim);font-size:14px}
 <section class="band" id="s-whitepine" data-page="whitepine">
 <div class="wrap">
  <h2>Whitepine Lake guide</h2>
- <p>You start in the Lodge great hall. Doors are cheap near the Lodge and get pricier the further out you go, up to the Weather Station on the Ridge.</p>
+ <p>You start in the Lodge great hall at the south end of the map. The frozen lake is in the middle, the Sawmill and Log Deck are north of it, and the Pass and the Weather Station sit up on the Ridge at the top. Doors are cheap near the Lodge and get pricier the further out you go.</p>
  <div class="tip">Whitepine's main Easter egg isn't in the game yet. Everything below is in now.</div>
+ <figure class="map"><a href="img/maps/wp_overview.jpg"><img src="img/maps/wp_overview.jpg" alt="Top-down map of Whitepine Lake with the start, power, Soul Forge, Ghost's three feeding spots, the dig site, fishing holes, rides, traps, perks, Fate Crate spots and Chewer machines marked" loading="lazy"></a>
+ <figcaption><span class="mk" style="--c:#f0f0f0">▶</span> start <span class="mk" style="--c:#f4b942">P</span> power <span class="mk" style="--c:#f4b942">F</span> Soul Forge <span class="mk" style="--c:#9b5de5">1</span><span class="mk" style="--c:#9b5de5">2</span><span class="mk" style="--c:#9b5de5">3</span> Ghost's feeding spots <span class="mk" style="--c:#9b5de5">D</span> dig site <span class="mk" style="--c:#00c8dc">H</span> fishing hole <span class="mk" style="--c:#00c8dc">SK</span> skates <span class="mk" style="--c:#2a9d8f">G</span> gondola lever <span class="mk" style="--c:#2a9d8f">TB</span> toboggan <span class="mk" style="--c:#e63946">DB</span> Dinner Bell <span class="mk" style="--c:#e63946">SL</span> Saw Line <span class="mk" style="--c:#457be6">K</span> perk <span class="mk" style="--c:#f77f00">?</span> Fate Crate spot <span class="mk" style="--c:#f06292">CH</span> Chewer Machine</figcaption></figure>
  <div class="guide">
   <div>
    <h3>Power</h3>
-   <p>The power switch is at the Sawmill. Throwing it opens the power shutters for free (including the Log Deck behind the Sawmill), starts the gondola, and turns on the Saw Line trap and most perks.</p>
-   <h3 style="margin-top:20px">Build the Sled Board shield</h3>
-   <p>Whitepine's shield is a toboggan cut down to a board. Each part is at one of its possible spots, picked at random each match:</p>
-   <ul class="where">
-    <li><b>Runners</b> (steel): the Cabin Row, the Fishing Camp, the Kennel Yard (on the sled by the fence), or the Boathouse.</li>
-    <li><b>Planks</b> (ash slats): the Fishing Camp, the Island, or the Gondola Station.</li>
-    <li><b>Rope</b> (hemp): the Guest Wing, the Kitchen, or the Boathouse.</li>
-   </ul>
-   <p>Ice fishing can also hand you a missing part. Build it at the crafting table in the Boathouse loft by holding E. After that it's free to take from the table.</p>
+   <p>The power switch <span class="mk" style="--c:#f4b942">P</span> is at the east end of the Sawmill. Throwing it opens the power shutters for free (including the Log Deck behind the Sawmill), starts the gondola, and turns on the Saw Line trap and most perks.</p>
+   <h3 style="margin-top:20px">Soul Forge</h3>
+   <p>The Soul Forge <span class="mk" style="--c:#f4b942">F</span> is in the mail car of the ghost train at the Pass, up on the Ridge. 5,000 to upgrade a gun.</p>
   </div>
   <div>
    <h3>Feed Ghost the sled dog</h3>
-   <p>Ghost, the lead sled dog, sits at his kennel in the Kennel Yard. Kill undead near him and he swallows their souls as wisps. When he's had enough he howls and runs to the next spot: first the Kennel (12 kills), then the Island (16), then the Ridge (20), with a few more needed per extra player.</p>
-   <p>After the third spot the team digs at the dig site on the Island. From then on his pack runs with you and drags down undead now and then.</p>
-   <h3 style="margin-top:20px">Ice fishing and skates</h3>
-   <p>Five fishing holes, 500 a cast, one catch per hole per round for the whole team. Hold your ground while the line runs. Each hole has its own odds of ammo, points, a gun, a Chewer, a perk, a shield part, or a frozen undead that thaws next to you. Grab skates from the Boathouse rack to move faster on the lake ice.</p>
+   <p>Ghost, the lead sled dog, starts at his kennel. Kill undead within about 20 studs of him and he swallows their souls as wisps. When he's had enough he howls and runs to the next spot. Each spot needs 3 more kills for every extra player.</p>
+   <ul class="where">
+    <li><span class="mk" style="--c:#9b5de5">1</span> <b>Kennel Yard</b>, north-east corner by the Sawmill: 12 kills.</li>
+    <li><span class="mk" style="--c:#9b5de5">2</span> <b>The Island</b>, north-west part: 16 kills.</li>
+    <li><span class="mk" style="--c:#9b5de5">3</span> <b>Weather Station</b>, east end of the Ridge: 20 kills.</li>
+    <li><span class="mk" style="--c:#9b5de5">D</span> <b>Dig site</b> on the Island, south of spot 2. After the third feeding the team digs here. From then on his pack runs with you and drags down undead now and then.</li>
+   </ul>
   </div>
  </div>
- <div class="grid">
-  <div class="card"><h3>Gondola</h3><p>Needs power, 500 a trip. Pull the lever to ride between the base yard and the Ridge. You can shoot from the car but can't be hit while it moves. A few undead dig out of the snow when you arrive.</p></div>
-  <div class="card"><h3>Toboggan</h3><p>Free and one way, from the Ridge down to the Fishing Camp. You can shoot on the way down.</p></div>
-  <div class="card"><h3>Dinner Bell</h3><p>At the Fishing Camp, 1,500. A Warden under the lake slams the ice and kills every normal undead nearby. Bosses are only staggered.</p></div>
-  <div class="card"><h3>Saw Line</h3><p>At the Sawmill, needs power, 1,000. The head saws run for 20 seconds and kill undead in the gap. Standing in it hurts you too.</p></div>
-  <div class="card"><h3>Storm rounds</h3><p>Instead of hound rounds, a whiteout rolls down from the Ridge. You can barely see, and fast, thin undead come through the windows. Kill them all for a Full Reload.</p></div>
-  <div class="card"><h3>Lucky Pour</h3><p>A random perk machine with Spider's Silk Soda, Static Cherry, Bond Soda and Final Stand. It starts at the Fishing Camp and moves around.</p></div>
+
+ <h3 class="sub">Build the Sled Board shield</h3>
+ <div class="guide">
+  <figure class="map"><a href="img/maps/wp_shield.jpg"><img src="img/maps/wp_shield.jpg" alt="Whitepine map with every possible Sled Board part spot marked" loading="lazy"></a>
+  <figcaption>Each part is at <b>one</b> of its spots, picked at random every match. <span class="mk" style="--c:#f0f0f0">W</span> = crafting table, <span class="mk" style="--c:#00c8dc">H</span> = fishing hole.</figcaption></figure>
+  <div>
+   <table class="key stack"><thead><tr><th>Mark</th><th>Part</th><th>Where exactly</th></tr></thead><tbody>
+    <tr><td><span class="mk" style="--c:#457be6">R1</span></td><td>Steel runners</td><td>Kennel Yard, north end by the gate to the Sawmill</td></tr>
+    <tr><td><span class="mk" style="--c:#457be6">R2</span></td><td>Steel runners</td><td>Cabin Row, by the cabins on the east side</td></tr>
+    <tr><td><span class="mk" style="--c:#457be6">R3</span></td><td>Steel runners</td><td>The Pass, on the ghost-train platform up on the Ridge</td></tr>
+    <tr><td><span class="mk" style="--c:#457be6">R4</span></td><td>Steel runners</td><td>Frozen lake, north-west part of the fishing camp</td></tr>
+    <tr><td><span class="mk" style="--c:#457be6">R5</span></td><td>Steel runners</td><td>Boathouse, north end</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">P1</span></td><td>Ash slats</td><td>General Store, east side</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">P2</span></td><td>Ash slats</td><td>The Island, north side</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">P3</span></td><td>Ash slats</td><td>Weather Station on the Ridge, west end</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">P4</span></td><td>Ash slats</td><td>South-east corner of the fishing camp, by the path to the Boathouse</td></tr>
+    <tr><td><span class="mk" style="--c:#f4b942">P5</span></td><td>Ash slats</td><td>Gondola Station, by the base of the cable</td></tr>
+    <tr><td><span class="mk" style="--c:#f77f00">C1</span></td><td>Hemp rope</td><td>West end of the Sawmill</td></tr>
+    <tr><td><span class="mk" style="--c:#f77f00">C2</span></td><td>Hemp rope</td><td>Guest Wing, north side</td></tr>
+    <tr><td><span class="mk" style="--c:#f77f00">C3</span></td><td>Hemp rope</td><td>Kitchen, east side</td></tr>
+    <tr><td><span class="mk" style="--c:#f77f00">C4</span></td><td>Hemp rope</td><td>Boathouse loft, west end</td></tr>
+   </tbody></table>
+   <p style="margin-top:14px">Ice fishing can also hand you a missing part, most often at the Boathouse hole. Build it at the crafting table <span class="mk" style="--c:#f0f0f0">W</span> up in the Boathouse loft by holding E. After that it's free to take from the table.</p>
+  </div>
+ </div>
+
+ <h3 class="sub">Ice fishing and skates</h3>
+ <p>Five fishing holes <span class="mk" style="--c:#00c8dc">H</span>, 500 a cast, one catch per hole per round for the whole team. Hold your ground while the line runs (about 3 seconds). Each hole has its own odds, painted on its sign:</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Hole</th><th>Where</th><th>Best for</th><th>Odds</th></tr></thead>
+  <tbody>
+   <tr><td>Camp North</td><td>North part of the fishing camp</td><td>Ammo</td><td>Ammo 40%, points 25%, gun 20%, Chewer 10%, frozen undead 5%</td></tr>
+   <tr><td>Camp Middle</td><td>Middle of the fishing camp</td><td>Guns</td><td>Gun 40%, ammo 25%, points 15%, shield part 10%, frozen undead 10%</td></tr>
+   <tr><td>Camp Dock</td><td>South-east of the camp, near the Boathouse path</td><td>Points</td><td>Points 45%, ammo 25%, Chewer 15%, perk 3%, frozen undead 12%</td></tr>
+   <tr><td>Boathouse</td><td>Inside the Boathouse</td><td>Shield parts</td><td>Shield part 30%, ammo 30%, points 25%, gun 10%, frozen undead 5%</td></tr>
+   <tr><td>Island</td><td>South side of the Island</td><td>Perks and Chewers</td><td>Gun 35%, Chewer 20%, points 19%, perk 6%, frozen undead 20%</td></tr>
+  </tbody>
+ </table></div>
+ <p style="margin-top:12px">A frozen undead thaws right next to you, so be ready. Points catches are 250, 500, 750 or 1,500. Grab skates <span class="mk" style="--c:#00c8dc">SK</span> from the rack in the south-west corner of the Boathouse loft to move 15% faster on the lake ice.</p>
+
+ <div class="grid" style="margin-top:24px">
+  <div class="card"><h3>Gondola</h3><p>Needs power, 500 a trip. Pull the lever <span class="mk" style="--c:#2a9d8f">G</span> at the Gondola Station on the east side, or at the Weather Station, to ride between them (16 seconds). You can shoot from the car but can't be hit while it moves. A few undead dig out of the snow when you arrive.</p></div>
+  <div class="card"><h3>Toboggan</h3><p>Free and one way, from the Weather Station <span class="mk" style="--c:#2a9d8f">TB</span> down to the fishing camp in 6 seconds. You can shoot on the way down.</p></div>
+  <div class="card"><h3>Dinner Bell</h3><p>In the south-west of the fishing camp <span class="mk" style="--c:#e63946">DB</span>, 1,500. A Warden under the lake slams the ice and kills every normal undead within about 22 studs. Bosses are only staggered. 2 minute cooldown.</p></div>
+  <div class="card"><h3>Saw Line</h3><p>In the middle of the Sawmill <span class="mk" style="--c:#e63946">SL</span>, needs power, 1,000. The head saws run for 20 seconds and kill undead in the gap. Standing in it hurts you too.</p></div>
+  <div class="card"><h3>Storm rounds</h3><p>Instead of hound rounds, a whiteout rolls down from the Ridge, first around round 5 to 7, then every 4 or 5 rounds. You can barely see, and fast, thin undead come through the windows. Kill them all for a Full Reload.</p></div>
+  <div class="card"><h3>Lucky Pour</h3><p>A random perk machine with Spider's Silk Soda, Static Cherry, Bond Soda and Final Stand. It starts at the fishing camp and moves around.</p></div>
  </div>
 
  <p class="next"><a href="#gear">Next: Perks and gear →</a></p>
